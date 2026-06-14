@@ -36,3 +36,7 @@ Then use the skill by name in Codex: `openclaw-config`.
 - Do not commit secrets. This repo ignores `.env`, key files, and common credential formats via `.gitignore`.
 - OpenClaw config is JSON5 (comments + trailing commas).
 - Official config docs live in the upstream repo: `openclaw/openclaw` (`docs/gateway/configuration.md`).
+
+## Download History
+
+[![Download History](https://skill-history.com/chart/caopulan/openclaw-config.svg)](https://skill-history.com/caopulan/openclaw-config)
